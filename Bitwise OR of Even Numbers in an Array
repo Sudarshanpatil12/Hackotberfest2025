@@ -1,0 +1,18 @@
+import java.util.*;
+
+class Solution {
+    public int evenNumberBitwiseORs(int[] nums) {
+        int result = 0;
+        boolean hasEven = false;
+
+        for (int num : nums) {
+            if (num % 2 == 0) {
+                result |= num; // Bitwise OR with even numbers
+                hasEven = true;
+            }
+        }
+
+        // If no even number exists, return 0 (or handle as required)
+        return hasEven ? result : 0;
+    }
+}
